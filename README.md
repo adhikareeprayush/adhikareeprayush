@@ -1,84 +1,48 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
-
-<p>Welcome to my page! </br> I'm Prayush Adhikari, Computer Engineering student and MERN Stack developer from <b>Nepal</b>, passionate about building scalable web applications and solving complex problems. </p>
-
-<h3>Things I code with</h3>
-<p>
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="Express.js" src="https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="Node.js" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Jenkins" src="https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="Redis" src="https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img alt="AWS" src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/linear-bento-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/linear-bento-light.svg" />
+    <img alt="Prayush Adhikari — Linear Precision Profile" src="./assets/linear-bento-dark.svg" width="880" />
+  </picture>
 </p>
 
-<h3>Open source projects</h3>
-<table>
-  <thead align="center">
-    <tr border: none;>
-      <td><b>🎁 Projects</b></td>
-      <td><b>⭐ Stars</b></td>
-      <td><b>📚 Forks</b></td>
-      <td><b>🛎 Issues</b></td>
-      <td><b>📬 Pull requests</b></td>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/adhikareeprayush/Portfolio-Website-Template"><b>Portfolio-Website-Template</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/adhikareeprayush&#x2F;Portfolio-Website-Template?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/adhikareeprayush&#x2F;Portfolio-Website-Template?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/adhikareeprayush&#x2F;Portfolio-Website-Template?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/adhikareeprayush&#x2F;Portfolio-Website-Template?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/adhikareeprayush/Git-Essentials"><b>Git-Essentials</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/adhikareeprayush&#x2F;Git-Essentials?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/adhikareeprayush&#x2F;Git-Essentials?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/adhikareeprayush&#x2F;Git-Essentials?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/adhikareeprayush&#x2F;Git-Essentials?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/adhikareeprayush/TheBookDB-API"><b>TheBookDB-API</b></a></td>
-      <td><img alt="Stars" src="https://img.shields.io/github/stars/adhikareeprayush&#x2F;TheBookDB-API?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Forks" src="https://img.shields.io/github/forks/adhikareeprayush&#x2F;TheBookDB-API?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/adhikareeprayush&#x2F;TheBookDB-API?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/adhikareeprayush&#x2F;TheBookDB-API?style=flat-square&labelColor=343b41"/></td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>My latest posts from Dev.to</h3>
-<ul>
-  <li><a href="https://dev.to/adhikareeprayush/your-first-hackathon-how-to-survive-24-to-36-hours-of-chaos-and-actually-enjoy-it-55cj"><b>🔥 Your First Hackathon: How to Survive 24 to 36 Hours of Chaos (and Actually Enjoy It)</b></a><br/><i>Nervous about your first hackathon? Here&#39;s how to pick a team, scope an idea you can actually finish, survive the sleepless hours, and present with confidence.</i></li>
-  <li><a href="https://dev.to/adhikareeprayush/how-to-land-your-first-freelance-client-as-a-student-with-no-experience-4a49"><b>🔥 How to Land Your First Freelance Client as a Student (With No Experience)</b></a><br/><i>No clients, no reviews, no experience? Here&#39;s a practical, honest guide for student developers to find, pitch, price, and deliver their first freelance project.</i></li>
-  <li><a href="https://dev.to/adhikareeprayush/your-resume-is-getting-rejected-by-a-robot-before-a-human-ever-sees-it-3oel"><b>🔥 Your Resume Is Getting Rejected by a Robot Before a Human Ever Sees It</b></a><br/><i>Applied to 100 jobs and heard nothing back? Your resume might be failing the applicant tracking system before a human reads it. Here&#39;s how to actually get through.</i></li>
-  <li><a href="https://dev.to/adhikareeprayush/building-a-career-network-when-you-dont-know-a-single-person-in-tech-1fpn"><b>🔥 Building a Career Network When You Don&#39;t Know a Single Person in Tech</b></a><br/><i>No industry contacts, no referrals, no &quot;my uncle works at Google&quot;? Here&#39;s a practical, non-cringe guide for students to build real connections from absolute zero.</i></li>
-  <li><a href="https://dev.to/adhikareeprayush/how-to-answer-tell-me-about-yourself-without-freezing-up-47mo"><b>🔥 How to Answer &quot;Tell Me About Yourself&quot; Without Freezing Up</b></a><br/><i>The question that opens almost every interview trips up more beginners than any technical problem. Here&#39;s how to build a short, honest answer and actually deliver it calmly.</i></li>
-  <li><a href="https://dev.to/adhikareeprayush/side-project-ideas-that-actually-impress-recruiters-not-another-to-do-app-ape"><b>🔥 Side Project Ideas That Actually Impress Recruiters (Not Another To-Do App)</b></a><br/><i>Skip the tutorial clones. Here are practical side project ideas for student developers, plus what makes a project stand out and how to present it so recruiters remember it.</i></li>
-</ul>
-
-<h3>Coding Statistics</h3>
-<p>📊 <b>LeetCode Stats:</b><br/>
-Total Solved: <b>300+</b> | Easy: <b>180</b> | Medium: <b>100</b> | Hard: <b>20</b>
+<p align="center">
+  <a href="https://github.com/adhikareeprayush">GitHub</a> &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/prayush-adhikari-2b2a9b2b5/">LinkedIn</a> &nbsp;&middot;&nbsp;
+  <a href="https://dev.to/adhikareeprayush">Dev.to</a> &nbsp;&middot;&nbsp;
+  <a href="https://leetcode.com/adhikareeprayush">LeetCode</a> &nbsp;&middot;&nbsp;
+  <a href="mailto:prayushadhikari555@gmail.com">Email</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/adhikareeprayush/adhikareeprayush/issues/new?title=Guestbook%3A+Hi+Prayush!&body=Leave+your+message+here...">Guestbook</a>
 </p>
 
-<h3>Where to find me</h3>
-<p><a href="https://github.com/adhikareeprayush" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/prayush-adhikari-2b2a9b2b5/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://dev.to/adhikareeprayush" target="_blank"><img alt="Dev.to" src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a> <a href="mailto:prayushadhikari555@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<sub>Kathmandu, NP (GMT+5:45) &middot; Latest commit: <code>sync: auto-updating profile every 3h</code></sub>
 
-------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: Saturday 2 January at 15:29 GMT+5:45<br /></p>
-<p align="center"><img src="https://github.com/adhikareeprayush/adhikareeprayush/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/adhikareeprayush/adhikareeprayush?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/adhikareeprayush/adhikareeprayush?style=flat-square&labelColor=343b41"/></p>
+### Selected Open Source
+
+| Repository | Description | Language | Stars | Forks |
+| :--- | :--- | :---: | :---: | :---: |
+| [**Portfolio-Website-Template**](https://github.com/adhikareeprayush/Portfolio-Website-Template) | Open-source portfolio website template | ![Language](https://img.shields.io/github/languages/top/adhikareeprayush/Portfolio-Website-Template?style=flat-square&labelColor=18181b&color=27272a) | ![Stars](https://img.shields.io/github/stars/adhikareeprayush/Portfolio-Website-Template?style=flat-square&labelColor=18181b&color=27272a) | ![Forks](https://img.shields.io/github/forks/adhikareeprayush/Portfolio-Website-Template?style=flat-square&labelColor=18181b&color=27272a) |
+| [**Git-Essentials**](https://github.com/adhikareeprayush/Git-Essentials) | Essential Git commands and workflow guide | ![Language](https://img.shields.io/github/languages/top/adhikareeprayush/Git-Essentials?style=flat-square&labelColor=18181b&color=27272a) | ![Stars](https://img.shields.io/github/stars/adhikareeprayush/Git-Essentials?style=flat-square&labelColor=18181b&color=27272a) | ![Forks](https://img.shields.io/github/forks/adhikareeprayush/Git-Essentials?style=flat-square&labelColor=18181b&color=27272a) |
+| [**TheBookDB-API**](https://github.com/adhikareeprayush/TheBookDB-API) | Book database API repository | ![Language](https://img.shields.io/github/languages/top/adhikareeprayush/TheBookDB-API?style=flat-square&labelColor=18181b&color=27272a) | ![Stars](https://img.shields.io/github/stars/adhikareeprayush/TheBookDB-API?style=flat-square&labelColor=18181b&color=27272a) | ![Forks](https://img.shields.io/github/forks/adhikareeprayush/TheBookDB-API?style=flat-square&labelColor=18181b&color=27272a) |
+
+### Writing on Dev.to
+
+| # | Article | Summary |
+| :--- | :--- | :--- |
+| `01` | [**Your First Hackathon: How to Survive 24 to 36 Hours of Chaos (and Actually Enjoy It)**](https://dev.to/adhikareeprayush/your-first-hackathon-how-to-survive-24-to-36-hours-of-chaos-and-actually-enjoy-it-55cj) | <sub>Nervous about your first hackathon? Here's how to pick a team, scope an idea you can actually finish, survive the sleepless hours, and present with confidence.</sub> |
+| `02` | [**How to Land Your First Freelance Client as a Student (With No Experience)**](https://dev.to/adhikareeprayush/how-to-land-your-first-freelance-client-as-a-student-with-no-experience-4a49) | <sub>No clients, no reviews, no experience? Here's a practical, honest guide for student developers to find, pitch, price, and deliver their first freelance project.</sub> |
+| `03` | [**Your Resume Is Getting Rejected by a Robot Before a Human Ever Sees It**](https://dev.to/adhikareeprayush/your-resume-is-getting-rejected-by-a-robot-before-a-human-ever-sees-it-3oel) | <sub>Applied to 100 jobs and heard nothing back? Your resume might be failing the applicant tracking system before a human reads it. Here's how to actually get through.</sub> |
+| `04` | [**Building a Career Network When You Don't Know a Single Person in Tech**](https://dev.to/adhikareeprayush/building-a-career-network-when-you-dont-know-a-single-person-in-tech-1fpn) | <sub>No industry contacts, no referrals, no "my uncle works at Google"? Here's a practical, non-cringe guide for students to build real connections from absolute zero.</sub> |
+| `05` | [**How to Answer "Tell Me About Yourself" Without Freezing Up**](https://dev.to/adhikareeprayush/how-to-answer-tell-me-about-yourself-without-freezing-up-47mo) | <sub>The question that opens almost every interview trips up more beginners than any technical problem. Here's how to build a short, honest answer and actually deliver it calmly.</sub> |
+| `06` | [**Side Project Ideas That Actually Impress Recruiters (Not Another To-Do App)**](https://dev.to/adhikareeprayush/side-project-ideas-that-actually-impress-recruiters-not-another-to-do-app-ape) | <sub>Skip the tutorial clones. Here are practical side project ideas for student developers, plus what makes a project stand out and how to present it so recruiters remember it.</sub> |
+
+### Collaborations &amp; Topics
+
+- **Collaboration:** Open to full-stack internships, freelance MVP builds, API/DevOps work, and open-source teams.
+- **Vote on my next article:** [Docker &amp; CI/CD for Students](https://github.com/adhikareeprayush/adhikareeprayush/issues/new?title=Article+Vote%3A+Docker+%26+CI/CD+for+Students&body=Voting+for+Docker+%26+CI/CD+for+Students!) &middot; [Production MERN Auth](https://github.com/adhikareeprayush/adhikareeprayush/issues/new?title=Article+Vote%3A+Production+MERN+Auth+Deep+Dive&body=Voting+for+Production+MERN+Auth+Deep+Dive!) &middot; [System Design Basics](https://github.com/adhikareeprayush/adhikareeprayush/issues/new?title=Article+Vote%3A+System+Design+Basics+for+Interviews&body=Voting+for+System+Design+Basics+for+Interviews!)
+- **Leave a note:** [Sign the Guestbook](https://github.com/adhikareeprayush/adhikareeprayush/issues/new?title=Guestbook%3A+Hi+Prayush!&body=Leave+your+message+here...) via GitHub Issues.
+
+---
+
+<sub>LeetCode: <b>300+</b> solved (180 Easy &middot; 100 Medium &middot; 20 Hard) &nbsp;&middot;&nbsp; Updated every 3 hours &nbsp;&middot;&nbsp; Last refresh: Saturday 2 January at 15:29 GMT+5:45</sub><br />
+<img alt="README build" src="https://github.com/adhikareeprayush/adhikareeprayush/actions/workflows/main.yaml/badge.svg" />

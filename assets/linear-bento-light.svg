@@ -1,0 +1,108 @@
+<svg width="880" height="420" viewBox="0 0 880 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prayush Adhikari — Linear Precision Bento Profile">
+  <defs>
+    <pattern id="lb-dots-l" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#D4D4D8" opacity="0.85"/>
+    </pattern>
+    <clipPath id="lb-id-clip-l">
+      <rect x="0.5" y="0.5" width="563" height="235" rx="12"/>
+    </clipPath>
+    <clipPath id="lb-lc-bar-l">
+      <rect x="600" y="206" width="256" height="5" rx="2.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Tile 1: Identity Hero -->
+  <g clip-path="url(#lb-id-clip-l)">
+    <rect x="0.5" y="0.5" width="563" height="235" rx="12" fill="#FAFAFA"/>
+    <rect x="0.5" y="0.5" width="563" height="235" fill="url(#lb-dots-l)"/>
+    <circle cx="33" cy="36" r="3.5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="45" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" fill="#52525B">KATHMANDU · GMT+5:45 · AVAILABLE</text>
+    <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#09090B">Prayush Adhikari</text>
+    <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#52525B">Computer Engineering student and full-stack developer.</text>
+    <text x="28" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#52525B">Building scalable MERN, Java, and DevOps systems.</text>
+    <line x1="28" y1="190" x2="536" y2="190" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="28" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">@adhikareeprayush · B.E. Computer Engineering</text>
+    <text x="536" y="214" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">3h auto-sync</text>
+  </g>
+  <rect x="0.5" y="0.5" width="563" height="235" rx="12" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Tile 2: Live Telemetry -->
+  <rect x="576.5" y="0.5" width="303" height="111" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="600" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" fill="#71717A">TELEMETRY</text>
+  <text x="856" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#059669">ONLINE</text>
+  <text x="600" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">LOC</text>
+  <text x="856" y="56" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#18181B">27.71 N  85.32 E</text>
+  <text x="600" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">NOW</text>
+  <text x="856" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#18181B">Product R&amp;D</text>
+  <text x="600" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">DEV</text>
+  <text x="856" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#18181B">6+ Dev.to guides</text>
+
+  <!-- Tile 3: LeetCode Summary -->
+  <rect x="576.5" y="124.5" width="303" height="111" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="600" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" fill="#71717A">LEETCODE SOLVED</text>
+  <text x="600" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#09090B">300+</text>
+  <text x="856" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#52525B">180E · 100M · 20H</text>
+  <rect x="600" y="206" width="256" height="5" rx="2.5" fill="#E4E4E7"/>
+  <g clip-path="url(#lb-lc-bar-l)">
+    <rect x="600" y="206" width="153" height="5" fill="#059669"/>
+    <rect x="755" y="206" width="84" height="5" fill="#D97706"/>
+    <rect x="841" y="206" width="15" height="5" fill="#DC2626"/>
+  </g>
+
+  <!-- Tile 4: Core Stack Matrix -->
+  <rect x="0.5" y="248.5" width="523" height="171" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="28" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" fill="#71717A">CORE STACK</text>
+  <text x="496" y="278" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">24 TOOLS</text>
+  <line x1="28" y1="292" x2="496" y2="292" stroke="#E4E4E7" stroke-width="1"/>
+
+  <text x="28" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">FRONTEND</text>
+  <text x="128" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#18181B">React · TypeScript · JavaScript · Figma</text>
+  <line x1="28" y1="335" x2="496" y2="335" stroke="#F4F4F5" stroke-width="1"/>
+
+  <text x="28" y="361" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">BACKEND</text>
+  <text x="128" y="361" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#18181B">Node.js · Express · Java · Spring · Python · C / C++</text>
+  <line x1="28" y1="377" x2="496" y2="377" stroke="#F4F4F5" stroke-width="1"/>
+
+  <text x="28" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">INFRA / DB</text>
+  <text x="128" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#18181B">Docker · Jenkins · Actions · AWS · PG · Mongo · Redis</text>
+
+  <!-- Tile 5: Coding Rhythm Histogram (sample NPT profile) -->
+  <rect x="536.5" y="248.5" width="343" height="171" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="560" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" fill="#71717A">CODING RHYTHM (NPT)</text>
+  <text x="856" y="278" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#059669">PEAK 18-00</text>
+  <line x1="560" y1="378" x2="856" y2="378" stroke="#E4E4E7" stroke-width="1"/>
+
+  <rect x="560" y="346" width="8" height="32" rx="2" fill="#D4D4D8"/>
+  <rect x="572" y="356" width="8" height="22" rx="2" fill="#D4D4D8"/>
+  <rect x="584" y="366" width="8" height="12" rx="2" fill="#E4E4E7"/>
+  <rect x="596" y="370" width="8" height="8" rx="2" fill="#E4E4E7"/>
+  <rect x="608" y="372" width="8" height="6" rx="2" fill="#E4E4E7"/>
+  <rect x="620" y="370" width="8" height="8" rx="2" fill="#E4E4E7"/>
+  <rect x="632" y="364" width="8" height="14" rx="2" fill="#D4D4D8"/>
+  <rect x="644" y="358" width="8" height="20" rx="2" fill="#D4D4D8"/>
+  <rect x="656" y="350" width="8" height="28" rx="2" fill="#A1A1AA"/>
+  <rect x="668" y="342" width="8" height="36" rx="2" fill="#A1A1AA"/>
+  <rect x="680" y="336" width="8" height="42" rx="2" fill="#71717A"/>
+  <rect x="692" y="344" width="8" height="34" rx="2" fill="#A1A1AA"/>
+  <rect x="704" y="348" width="8" height="30" rx="2" fill="#A1A1AA"/>
+  <rect x="716" y="338" width="8" height="40" rx="2" fill="#71717A"/>
+  <rect x="728" y="330" width="8" height="48" rx="2" fill="#71717A"/>
+  <rect x="740" y="334" width="8" height="44" rx="2" fill="#71717A"/>
+  <rect x="752" y="328" width="8" height="50" rx="2" fill="#52525B"/>
+  <rect x="764" y="322" width="8" height="56" rx="2" fill="#52525B"/>
+  <rect x="776" y="310" width="8" height="68" rx="2" fill="#27272A"/>
+  <rect x="788" y="304" width="8" height="74" rx="2" fill="#09090B"/>
+  <rect x="800" y="308" width="8" height="70" rx="2" fill="#09090B"/>
+  <rect x="812" y="314" width="8" height="64" rx="2" fill="#27272A"/>
+  <rect x="824" y="320" width="8" height="58" rx="2" fill="#52525B"/>
+  <rect x="836" y="332" width="8" height="46" rx="2" fill="#71717A"/>
+  <rect x="848" y="342" width="8" height="36" rx="2" fill="#A1A1AA"/>
+
+  <text x="560" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">00</text>
+  <text x="632" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">06</text>
+  <text x="704" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">12</text>
+  <text x="776" y="400" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#09090B">18</text>
+  <text x="856" y="400" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#71717A">23</text>
+</svg>

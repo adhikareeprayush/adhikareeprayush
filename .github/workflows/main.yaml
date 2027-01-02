@@ -6,6 +6,7 @@ on:
       - master
   schedule:
     - cron: '0 */3 * * *'
+  workflow_dispatch:
 
 jobs:
   build:
@@ -25,13 +26,13 @@ jobs:
           key: ${{ runner.os }}-js-${{ hashFiles('package-lock.json') }}
       - name: Install dependencies
         run: npm install
-      - name: Generate README file
+      - name: Generate README and SVG plates
         run: node index.js
         env:
           GITHUB_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
           LEETCODE_USERNAME: adhikareeprayush
-      - name: Push new README.md
+      - name: Push updated README and SVGs
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'docs: update README with latest data'
-          file_pattern: README.md
+          file_pattern: 'README.md assets/linear-bento-dark.svg assets/linear-bento-light.svg'

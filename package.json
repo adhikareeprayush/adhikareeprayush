@@ -1,32 +1,32 @@
 {
-  "name": "thmsgbrt",
-  "version": "1.0.0",
-  "description": "A dynamic README.md for your GitHub Profile, using Actions, Javascript and Mustache.",
+  "name": "adhikareeprayush",
+  "version": "2.0.0",
+  "description": "Self-updating Linear Precision GitHub Profile README powered by GitHub Actions, Node.js, Mustache, and adaptive dark/light SVGs.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "build": "node index.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thmsgbrt/thmsgbrt.git"
+    "url": "git+https://github.com/adhikareeprayush/adhikareeprayush.git"
   },
   "keywords": [
-    "readme.md",
-    "github",
-    "actions",
-    "dynamic",
-    "javascript"
+    "readme",
+    "github-profile",
+    "github-actions",
+    "mustache",
+    "svg"
   ],
-  "author": "Thomas Guibert",
+  "author": "Prayush Adhikari",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/thmsgbrt/thmsgbrt/issues"
+    "url": "https://github.com/adhikareeprayush/adhikareeprayush/issues"
   },
-  "homepage": "https://github.com/thmsgbrt/thmsgbrt#readme",
+  "homepage": "https://github.com/adhikareeprayush/adhikareeprayush#readme",
   "dependencies": {
     "dotenv": "^8.2.0",
     "mustache": "^4.0.1",
-    "node-fetch": "^2.6.1",
-    "puppeteer": "^5.1.0"
+    "node-fetch": "^2.6.1"
   }
 }
