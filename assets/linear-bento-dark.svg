@@ -46,9 +46,9 @@
   <text x="856" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#A1A1AA">180E · 100M · 20H</text>
   <rect x="600" y="206" width="256" height="5" rx="2.5" fill="#27272A"/>
   <g clip-path="url(#lb-lc-bar-d)">
-    <rect x="600" y="206" width="153" height="5" fill="#10B981"/>
-    <rect x="755" y="206" width="84" height="5" fill="#F59E0B"/>
-    <rect x="841" y="206" width="15" height="5" fill="#EF4444"/>
+    <rect x="600" y="206" width="151" height="5" fill="#10B981"/>
+    <rect x="753" y="206" width="84" height="5" fill="#F59E0B"/>
+    <rect x="839" y="206" width="17" height="5" fill="#EF4444"/>
   </g>
 
   <!-- Tile 4: Core Stack Matrix -->
